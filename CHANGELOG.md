@@ -1,5 +1,8 @@
 # Check Links – changelog
 
+## v1.13.1 (loader 1.2.0) – 29 Nov 2026
+- "Send to Segregation Manager" now opens the BIM Hub: https://studio360-bim.web.app/msm/ (the old GitHub Pages address is replaced automatically; another address can still be set under Settings › App).
+
 ## v1.13.0 (loader 1.2.0) – 25 Nov 2026
 - Asks before updating: when Check Links opens and a new version is on GitHub, a window shows what's new and offers Update now / Later / Skip this version. Nothing is installed without your OK.
 - "Check for updates" link at the bottom right of the window, and "Update log" to see every check and install.

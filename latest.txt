@@ -1,7 +1,4 @@
-version=1.13.0
-net48=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/CheckLinks-releases/main/v1.13.0/CheckLinks_net48.dll|eb933c1c0597320b0b8d6430c8366586db537e48ffc78724e870fa284ed22c28
-net8=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/CheckLinks-releases/main/v1.13.0/CheckLinks_net8.dll|d1e9c28794d53e9b00d0f887adf5e3dc3a1837f0fce8f69de4e9d1d3f1139bc0
-note=Asks before updating: when Check Links opens and a new version is on GitHub, a window shows what's new and offers Update now / Later / Skip this version. Nothing is installed without your OK.
-note="Check for updates" link at the bottom right of the window, and "Update log" to see every check and install.
-note=After an update, close the window and click Check Links again – no Revit restart.
-note=Needs this setup once (new loader); after that updates come from inside the add-in.
+version=1.13.1
+net48=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/CheckLinks-releases/main/v1.13.1/CheckLinks_net48.dll|5474782138b57aa06c448363ff43fefbe94b6177ee11b2843590b1acefdfd147
+net8=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/CheckLinks-releases/main/v1.13.1/CheckLinks_net8.dll|27ed13b5418d5a33ff0c476126db53b2fbb9460d56ab873db509a0525c0408c1
+note="Send to Segregation Manager" now opens the BIM Hub: https://studio360-bim.web.app/msm/ (the old GitHub Pages address is replaced automatically; another address can still be set under Settings › App).
