@@ -1,4 +1,5 @@
-version=1.13.1
-net48=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/CheckLinks-releases/main/v1.13.1/CheckLinks_net48.dll|5474782138b57aa06c448363ff43fefbe94b6177ee11b2843590b1acefdfd147
-net8=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/CheckLinks-releases/main/v1.13.1/CheckLinks_net8.dll|27ed13b5418d5a33ff0c476126db53b2fbb9460d56ab873db509a0525c0408c1
-note="Send to Segregation Manager" now opens the BIM Hub: https://studio360-bim.web.app/msm/ (the old GitHub Pages address is replaced automatically; another address can still be set under Settings › App).
+version=1.13.2
+net48=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/CheckLinks-releases/main/v1.13.2/CheckLinks_net48.dll|59ec6e94adb4fbd0cfb21c41ca7840193bb7566eb4f615d54e48c48460fe04af
+net8=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/CheckLinks-releases/main/v1.13.2/CheckLinks_net8.dll|5520b9f05ed8b2e8d5f7b111007059d26ff2138b64d06d5efeac35738b6d504e
+note=Fix: after "Update now", reopening Check Links kept running the old version and asked to update again. The new loader loads each version separately, so the update takes over at the next click without restarting Revit (needs this setup once).
+note=With an older loader the update window now says "Restart Revit to use it", and it no longer asks again for a version that is already installed.
