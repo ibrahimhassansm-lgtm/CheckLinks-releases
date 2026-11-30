@@ -1,5 +1,7 @@
-version=1.13.2
-net48=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/CheckLinks-releases/main/v1.13.2/CheckLinks_net48.dll|59ec6e94adb4fbd0cfb21c41ca7840193bb7566eb4f615d54e48c48460fe04af
-net8=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/CheckLinks-releases/main/v1.13.2/CheckLinks_net8.dll|5520b9f05ed8b2e8d5f7b111007059d26ff2138b64d06d5efeac35738b6d504e
-note=Fix: after "Update now", reopening Check Links kept running the old version and asked to update again. The new loader loads each version separately, so the update takes over at the next click without restarting Revit (needs this setup once).
-note=With an older loader the update window now says "Restart Revit to use it", and it no longer asks again for a version that is already installed.
+version=1.14.0
+net48=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/CheckLinks-releases/main/v1.14.0/CheckLinks_net48.dll|307864f28e3b00a6f304aa70b78fd85d6fc4e7a1a874efad80ff29d171ee4882
+net8=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/CheckLinks-releases/main/v1.14.0/CheckLinks_net8.dll|81b2bee2793bd521fc93211ad025c0d0a5343d6f6f18d95c642c18afa36725a5
+changelog=abf659c343f5eb2cc698ba024811809ba31d0c5377fa61102277c1f1b212ab95
+note=Signed updates: an update is offered and installed only if it carries the publisher's signature; changed or unsigned files are refused.
+note=The results are handed to the Segregation Manager website only (no other website), and the one-time code works once.
+note=Updating works as before: Update now / Later / Skip this version.

@@ -1,11 +1,9 @@
 # Check Links – changelog
 
-## v1.13.2 (loader 1.3.0) – 29 Nov 2026
-- Fix: after "Update now", reopening Check Links kept running the old version and asked to update again. The new loader loads each version separately, so the update takes over at the next click without restarting Revit (needs this setup once).
-- With an older loader the update window now says "Restart Revit to use it", and it no longer asks again for a version that is already installed.
-
-## v1.13.1 (loader 1.2.0) – 29 Nov 2026
-- "Send to Segregation Manager" now opens the BIM Hub: https://studio360-bim.web.app/msm/ (the old GitHub Pages address is replaced automatically; another address can still be set under Settings › App).
+## v1.14.0 (loader 1.3.0) – 29 Nov 2026
+- Signed updates: an update is offered and installed only if it carries the publisher's signature; changed or unsigned files are refused.
+- The results are handed to the Segregation Manager website only (no other website), and the one-time code works once.
+- Updating works as before: Update now / Later / Skip this version.
 
 ## v1.13.0 (loader 1.2.0) – 25 Nov 2026
 - Asks before updating: when Check Links opens and a new version is on GitHub, a window shows what's new and offers Update now / Later / Skip this version. Nothing is installed without your OK.
